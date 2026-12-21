@@ -1,0 +1,7 @@
+streamlit>=1.36
+groq>=0.11.0
+sentence-transformers>=3.0.0
+torch
+faiss-cpu
+pypdf>=4.2.0
+numpy

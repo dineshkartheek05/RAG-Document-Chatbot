@@ -1,0 +1,91 @@
+ARTIFICIAL INTELLIGENCE (AI): HISTORY AND BASICS
+==================================================
+
+This document explains Artificial Intelligence in simple language. It is a sample document for testing a document question-answering chatbot.
+
+1. WHAT IS ARTIFICIAL INTELLIGENCE?
+
+Artificial Intelligence, or AI, is a field of computer science that focuses on building computer systems that can perform tasks commonly associated with human intelligence.
+
+Examples of these tasks include understanding language, recognizing pictures, solving problems, making recommendations, and planning actions.
+
+A simple example is a voice assistant that understands a spoken question and responds.
+
+2. A SHORT HISTORY OF AI
+
+- 1943: Researchers Warren McCulloch and Walter Pitts published an early mathematical model of an artificial neuron.
+- 1950: Alan Turing published a paper asking whether machines can think. He proposed what later became known as the Turing Test.
+- 1956: The Dartmouth Summer Research Project helped establish Artificial Intelligence as a research field. The term "artificial intelligence" is associated with this workshop and John McCarthy.
+- 1958: Frank Rosenblatt introduced the Perceptron, an early learning model inspired by the idea of a neuron.
+- 1960s: Researchers built early programs that could solve specific problems and work with simple language. ELIZA, an early conversation program, was created in the mid-1960s.
+- 1970s: Researchers explored knowledge-based systems. Progress was slower than many expectations, and funding and interest declined in parts of the field.
+- 1980s: Expert systems became commercially important. These systems used rules and stored specialist knowledge to make decisions in limited areas.
+- Late 1980s and early 1990s: Interest and funding declined again during a period often called an AI winter.
+- 1997: IBM's Deep Blue computer defeated world chess champion Garry Kasparov in a match.
+- 2012: The AlexNet deep-learning system achieved a major result in the ImageNet image-recognition competition and helped increase interest in deep learning.
+- 2016: DeepMind's AlphaGo defeated Go champion Lee Sedol.
+- 2017: Researchers introduced the Transformer neural-network architecture, which later became important in many language and generative AI systems.
+- 2022: ChatGPT was released for public use and helped bring generative AI tools to a much wider audience.
+
+3. MAIN AREAS OF AI
+
+- Machine Learning: Systems learn patterns from data instead of relying only on hand-written rules.
+- Natural Language Processing (NLP): Systems work with human language, such as text and speech.
+- Computer Vision: Systems interpret images and videos.
+- Robotics: Systems sense their surroundings and perform physical actions.
+- Expert Systems: Rule-based programs use stored knowledge to provide recommendations or decisions.
+- Generative AI: Systems create new content such as text, images, audio, video, or code.
+
+4. TYPES OF AI
+
+A common practical distinction is:
+
+- Narrow AI: Designed for a specific task or a limited set of tasks. Examples include spam filters, face recognition, translation tools, and recommendation systems.
+- Artificial General Intelligence (AGI): A proposed form of AI with broad capabilities across many different tasks at a human-like level. It remains a research goal; today's widely deployed AI systems are not generally accepted as AGI.
+
+5. EVERYDAY USES OF AI
+
+- Maps use AI-related methods to estimate travel times and suggest routes.
+- Email services use machine learning to identify spam.
+- Shopping and video services recommend products or content.
+- Banks use automated systems to help identify unusual transactions.
+- Phones use speech recognition and image-processing features.
+- Healthcare teams may use AI tools to support analysis of medical images and other information.
+
+6. BENEFITS OF AI
+
+- It can process large amounts of information quickly.
+- It can automate repetitive tasks.
+- It can help people find patterns in data.
+- It can provide services at any time.
+- It can support people in areas such as education, transport, and healthcare.
+
+7. LIMITATIONS AND RISKS
+
+- AI systems can make mistakes and produce incorrect answers.
+- Biased or incomplete training data can lead to unfair results.
+- Some systems are difficult to explain.
+- Personal data may be exposed if systems are designed or used carelessly.
+- AI tools may require significant computing power.
+- Important decisions should have suitable human review and accountability.
+
+8. AI AND MACHINE LEARNING: WHAT IS THE DIFFERENCE?
+
+Artificial Intelligence is the broad field of building systems that perform intelligent tasks.
+
+Machine Learning is one approach within AI. It allows a computer to learn patterns from examples or data.
+
+For example, an email spam filter is an AI application that may use a machine-learning model trained on examples of spam and normal emails.
+
+9. QUICK REVISION
+
+- AI stands for Artificial Intelligence.
+- The Dartmouth workshop took place in 1956.
+- Alan Turing published his well-known paper about machine intelligence in 1950.
+- Deep Blue defeated Garry Kasparov in 1997.
+- AlexNet helped popularize modern deep learning in 2012.
+- AlphaGo defeated Lee Sedol in 2016.
+- Machine Learning is a subfield of AI.
+- Narrow AI is designed for specific tasks.
+
+END OF DOCUMENT
